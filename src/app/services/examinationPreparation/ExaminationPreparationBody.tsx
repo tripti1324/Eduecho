@@ -1,4 +1,4 @@
-import { GirlWithPen } from "../../../../assets/images";
+import { GirlWithPen,examPreppage } from "../../../../assets/images";
 export default function ExaminationPreparationBody() {
   return (
     <section
@@ -27,7 +27,7 @@ export default function ExaminationPreparationBody() {
         </div>
 
         <img
-          src={GirlWithPen.src}
+          src={examPreppage.src}
           className="w-full rounded-lg"
         />
       </div>

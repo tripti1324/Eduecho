@@ -135,7 +135,7 @@ export default function Footer() {
                 className="mt-1"
               />
               <p>
-                1009 B Wing, 10th Floor, Mittal Tower, MG Road Bangalore, Karnataka - 560001
+                Trip In Minutes Pvt Ltd, Office No. 230, 2nd floor,Sudama Space,Shree Ram Nagar Complex, Vartak Road Near Flyover, Virar West 401303
               </p>
             </div>
 

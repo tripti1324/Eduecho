@@ -1,4 +1,4 @@
-import { educationAbroad } from "../../../../assets/images";
+import { educationAbroad,InterviewPrep } from "../../../../assets/images";
 export default function InterviewPreparationBody() {
   return (
     <section className="
@@ -24,7 +24,7 @@ export default function InterviewPreparationBody() {
         </div>
 
         <img
-          src={educationAbroad.src}
+          src={InterviewPrep.src}
           className="w-full rounded-lg"
         />
       </div>
